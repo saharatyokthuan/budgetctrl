@@ -2,7 +2,7 @@
 
 เว็บแอปจัดการการเงินส่วนตัวแบบหลายหน้า ทำงานบนเบราว์เซอร์ รองรับ PWA/ออฟไลน์ เก็บข้อมูลในเครื่องผ่าน `localStorage`
 
-🔗 **ใช้งานออนไลน์:** https://saharatyokthuan.github.io/budgetctrl/
+🔗 **ใช้งานออนไลน์:** https://zetxero-main.github.io/budgetctrl/
 
 ---
 
@@ -46,7 +46,7 @@ budgetctrl/
 ## 🚀 วิธีใช้งาน
 
 ### ออนไลน์
-เปิด https://saharatyokthuan.github.io/budgetctrl/
+เปิด https://zetxero-main.github.io/budgetctrl/
 
 ### ในเครื่อง
 เปิดไฟล์ `index.html` ในเบราว์เซอร์ได้ทันที — หรือรันผ่าน local server:
