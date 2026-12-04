@@ -7,7 +7,12 @@ const Utils = {
     return n.toLocaleString('th-TH',{minimumFractionDigits:2,maximumFractionDigits:2});
   },
 
-  todayISO(){ return new Date().toISOString().slice(0,10); },
+  localISO(d){
+    const p = n => String(n).padStart(2,'0');
+    return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;
+  },
+
+  todayISO(){ return this.localISO(new Date()); },
 
   monthKey(dateStr){ return (dateStr||this.todayISO()).slice(0,7); }, // YYYY-MM
 
@@ -29,7 +34,7 @@ const Utils = {
     if(freq==='daily') d.setDate(d.getDate()+1);
     else if(freq==='weekly') d.setDate(d.getDate()+7);
     else if(freq==='monthly') d.setMonth(d.getMonth()+1);
-    return d.toISOString().slice(0,10);
+    return this.localISO(d);
   },
 
   escapeHtml(s){
