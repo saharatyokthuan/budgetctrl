@@ -2,7 +2,7 @@
   "name": "BUDGET//CTRL+",
   "short_name": "BudgetCtrl",
   "description": "แอปบันทึกการเงิน หนี้สิน งบประมาณ เป้าหมายออม",
-  "start_url": "/index.html",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#0F1419",
   "theme_color": "#0F1419",

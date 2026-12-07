@@ -25,7 +25,6 @@
 ```
 budgetctrl/
 ├── index.html              # หน้าแรก / Dashboard
-├── dashboard.html          # หน้าสรุปภาพรวม
 ├── transactions.html       # หน้ารายการทั้งหมด
 ├── budget.html             # หน้างบประมาณ
 ├── debts.html              # หน้าหนี้สิน
